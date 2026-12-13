@@ -12,7 +12,7 @@ I enjoy building real-world systems that combine intelligent decision-making, ef
 
 ## 🚀 About Me
 
-- 🐍 Advanced Python Developer
+-  Python Developer
 - 💻 Software Development Enthusiast
 - 🧠 Machine Learning & Deep Learning Practitioner
 - ⚡ FastAPI Backend Developer
