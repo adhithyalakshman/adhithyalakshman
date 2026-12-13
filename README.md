@@ -27,10 +27,8 @@ I enjoy building real-world systems that combine intelligent decision-making, ef
 
 ### Programming
 
-- Python (Advanced)
-- C (Basic)
-- C++ (Basic)
-- JavaScript  (Basic)
+- Python 
+- C 
 
 ### Software Engineering
 
